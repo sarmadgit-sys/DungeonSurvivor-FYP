@@ -1,0 +1,46 @@
+{
+ "character": "TheMaiden",
+ "rig": "TheMaiden_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "TheMaiden_Rig|TheMaiden_Idle",
+   "name": "TheMaiden_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 97,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "TheMaiden_Rig|TheMaiden_Walk",
+   "name": "TheMaiden_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 41,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "TheMaiden_Rig|TheMaiden_Talk",
+   "name": "TheMaiden_Talk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 97,
+   "fps": 30,
+   "note": "talking loop: identical to Idle, only the jaw moves (syllables)",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}

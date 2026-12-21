@@ -1,0 +1,228 @@
+{
+ "character": "Spellcaster",
+ "rig": "Spellcaster_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "Spellcaster_Rig|Spellcaster_Idle",
+   "name": "Spellcaster_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 91,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_Walk",
+   "name": "Spellcaster_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 49,
+   "fps": 30,
+   "note": "floating glide (feet never touch the ground); loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_Run",
+   "name": "Spellcaster_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 31,
+   "fps": 30,
+   "note": "fast floating dash; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_Roar",
+   "name": "Spellcaster_Roar",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 72,
+   "fps": 30,
+   "note": "roar / taunt; events RoarStart, RoarEnd",
+   "events": [
+    {
+     "name": "RoarStart",
+     "frame": 19
+    },
+    {
+     "name": "RoarEnd",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_StaffLightRay",
+   "name": "Spellcaster_StaffLightRay",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 74,
+   "fps": 30,
+   "note": "staff points forward, light ray from VFX_StaffOrb between RayStart and RayEnd",
+   "events": [
+    {
+     "name": "RayStart",
+     "frame": 20
+    },
+    {
+     "name": "RayEnd",
+     "frame": 52
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_HaloBarrage",
+   "name": "Spellcaster_HaloBarrage",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 104,
+   "fps": 30,
+   "note": "big halo ring grows (no tilt); the six small rings grow one by one and fire from VFX_HaloRing_1..6 (Ray1..Ray6); after RaysEnd they return",
+   "events": [
+    {
+     "name": "Ray1",
+     "frame": 24
+    },
+    {
+     "name": "Ray2",
+     "frame": 32
+    },
+    {
+     "name": "Ray3",
+     "frame": 40
+    },
+    {
+     "name": "Ray4",
+     "frame": 48
+    },
+    {
+     "name": "Ray5",
+     "frame": 56
+    },
+    {
+     "name": "Ray6",
+     "frame": 64
+    },
+    {
+     "name": "RaysEnd",
+     "frame": 78
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_HaloRain",
+   "name": "Spellcaster_HaloRain",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 96,
+   "fps": 30,
+   "note": "halo tilts flat (rings face up), rays fire upward (RaysUp1-3) then fall on the target position (RaysFall); halo returns. VFX on VFX_Halo",
+   "events": [
+    {
+     "name": "HaloTilted",
+     "frame": 18
+    },
+    {
+     "name": "RaysUp1",
+     "frame": 24
+    },
+    {
+     "name": "RaysUp2",
+     "frame": 32
+    },
+    {
+     "name": "RaysUp3",
+     "frame": 40
+    },
+    {
+     "name": "RaysFall",
+     "frame": 60
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_TeleportStart",
+   "name": "Spellcaster_TeleportStart",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 34,
+   "fps": 30,
+   "note": "gather, burst, spin; Unity hides the mesh at Vanish (last frame holds)",
+   "events": [
+    {
+     "name": "TeleportCharge",
+     "frame": 9
+    },
+    {
+     "name": "Vanish",
+     "frame": 30
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_TeleportEnd",
+   "name": "Spellcaster_TeleportEnd",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 36,
+   "fps": 30,
+   "note": "appears spinning (Appear at frame 1) and settles into the float stance",
+   "events": [
+    {
+     "name": "Appear",
+     "frame": 1
+    },
+    {
+     "name": "Land",
+     "frame": 18
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Spellcaster_Rig|Spellcaster_Death",
+   "name": "Spellcaster_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 72,
+   "fps": 30,
+   "note": "death (backward, legs straight): drops out of the float and falls on her back; event Fall; hold last frame",
+   "events": [
+    {
+     "name": "Fall",
+     "frame": 27
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}

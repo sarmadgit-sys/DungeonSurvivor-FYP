@@ -1,0 +1,168 @@
+{
+ "character": "CinderElemental",
+ "rig": "CinderElemental_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "CinderElemental_Rig|CinderElemental_Idle",
+   "name": "CinderElemental_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 89,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_Walk",
+   "name": "CinderElemental_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 39,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_Run",
+   "name": "CinderElemental_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 23,
+   "fps": 30,
+   "note": "in-place run cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_Roar",
+   "name": "CinderElemental_Roar",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 76,
+   "fps": 30,
+   "note": "roar / taunt; events RoarStart, RoarEnd",
+   "events": [
+    {
+     "name": "RoarStart",
+     "frame": 19
+    },
+    {
+     "name": "RoarEnd",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_FireBreath",
+   "name": "CinderElemental_FireBreath",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 84,
+   "fps": 30,
+   "note": "inhale then fire breath from VFX_Mouth sweeping left->right; events BreathStart/BreathEnd",
+   "events": [
+    {
+     "name": "BreathStart",
+     "frame": 23
+    },
+    {
+     "name": "BreathEnd",
+     "frame": 61
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_FireTornado",
+   "name": "CinderElemental_FireTornado",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 90,
+   "fps": 30,
+   "note": "arms stir a circle, then thrust up to raise a fire tornado; events TornadoCharge, TornadoSpawn",
+   "events": [
+    {
+     "name": "TornadoCharge",
+     "frame": 16
+    },
+    {
+     "name": "TornadoSpawn",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_FireSwordCombo",
+   "name": "CinderElemental_FireSwordCombo",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 83,
+   "fps": 30,
+   "note": "fire sword forms in the right hand (SwordForm), 3 slashes, then vanishes (SwordVanish)",
+   "events": [
+    {
+     "name": "SwordForm",
+     "frame": 8
+    },
+    {
+     "name": "Hit1",
+     "frame": 20
+    },
+    {
+     "name": "Hit2",
+     "frame": 38
+    },
+    {
+     "name": "Hit3",
+     "frame": 59
+    },
+    {
+     "name": "SwordVanish",
+     "frame": 72
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "CinderElemental_Rig|CinderElemental_Death",
+   "name": "CinderElemental_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 66,
+   "fps": 30,
+   "note": "death (forward): drops to the knees and falls face down; event Fall; hold last frame",
+   "events": [
+    {
+     "name": "Kneel",
+     "frame": 20
+    },
+    {
+     "name": "Fall",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}

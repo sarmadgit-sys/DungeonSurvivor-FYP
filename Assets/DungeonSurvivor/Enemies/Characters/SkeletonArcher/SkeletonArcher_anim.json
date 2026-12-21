@@ -1,0 +1,112 @@
+{
+ "character": "SkeletonArcher",
+ "rig": "SkeletonArcher_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_Idle",
+   "name": "SkeletonArcher_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 81,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_Walk",
+   "name": "SkeletonArcher_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 35,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_Run",
+   "name": "SkeletonArcher_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 21,
+   "fps": 30,
+   "note": "in-place run cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_ArrowShoot",
+   "name": "SkeletonArcher_ArrowShoot",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 66,
+   "fps": 30,
+   "note": "pull the arrow from the hip holster, nock, draw, Release (arrow hides: spawn the projectile at VFX_WeaponTip_L / bow), a new arrow grows back in the holster",
+   "events": [
+    {
+     "name": "Grab",
+     "frame": 11
+    },
+    {
+     "name": "Nock",
+     "frame": 22
+    },
+    {
+     "name": "Release",
+     "frame": 38
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_BowMelee",
+   "name": "SkeletonArcher_BowMelee",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 46,
+   "fps": 30,
+   "note": "swings the bow like a club (left hand), horizontal strike",
+   "events": [
+    {
+     "name": "Hit",
+     "frame": 15
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "SkeletonArcher_Rig|SkeletonArcher_Death",
+   "name": "SkeletonArcher_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 60,
+   "fps": 30,
+   "note": "death (forward): drops to the knees and falls face down; event Fall; hold last frame",
+   "events": [
+    {
+     "name": "Kneel",
+     "frame": 20
+    },
+    {
+     "name": "Fall",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}

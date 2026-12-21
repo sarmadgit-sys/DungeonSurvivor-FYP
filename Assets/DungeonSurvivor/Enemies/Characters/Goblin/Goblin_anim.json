@@ -1,0 +1,156 @@
+{
+ "character": "Goblin",
+ "rig": "Goblin_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "Goblin_Rig|Goblin_Idle",
+   "name": "Goblin_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 81,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_Walk",
+   "name": "Goblin_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 33,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_Run",
+   "name": "Goblin_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 21,
+   "fps": 30,
+   "note": "in-place run cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_Roar",
+   "name": "Goblin_Roar",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 72,
+   "fps": 30,
+   "note": "roar / taunt; events RoarStart, RoarEnd",
+   "events": [
+    {
+     "name": "RoarStart",
+     "frame": 19
+    },
+    {
+     "name": "RoarEnd",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_MacheteSlash",
+   "name": "Goblin_MacheteSlash",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 66,
+   "fps": 30,
+   "note": "3-hit machete string: diagonal, backhand, overhead chop",
+   "events": [
+    {
+     "name": "Hit1",
+     "frame": 12
+    },
+    {
+     "name": "Hit2",
+     "frame": 28
+    },
+    {
+     "name": "Hit3",
+     "frame": 47
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_Punch",
+   "name": "Goblin_Punch",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 34,
+   "fps": 30,
+   "note": "left-hand punch (machete stays in right hand)",
+   "events": [
+    {
+     "name": "Hit",
+     "frame": 11
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "Goblin_Rig|Goblin_JumpAttack",
+   "name": "Goblin_JumpAttack",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 55,
+   "fps": 30,
+   "note": "in-place leap + landing chop; move about 2.06 m in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 13
+    },
+    {
+     "name": "Hit",
+     "frame": 28
+    },
+    {
+     "name": "Land",
+     "frame": 28
+    }
+   ],
+   "moveStart": 13,
+   "moveEnd": 28,
+   "moveMetres": 2.06
+  },
+  {
+   "take": "Goblin_Rig|Goblin_Death",
+   "name": "Goblin_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 64,
+   "fps": 30,
+   "note": "death (back); event Fall (ground impact); ends lying, hold last frame",
+   "events": [
+    {
+     "name": "Fall",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}
