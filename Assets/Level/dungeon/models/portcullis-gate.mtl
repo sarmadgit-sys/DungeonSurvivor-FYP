@@ -1,0 +1,17 @@
+newmtl Stone_A
+Kd 0.8 0.8 0.8
+
+newmtl Stone_B
+Kd 0.8 0.8 0.8
+
+newmtl Stone_C
+Kd 0.8 0.8 0.8
+
+newmtl Stone_Damp
+Kd 0.8 0.8 0.8
+
+newmtl Mortar
+Kd 0.8 0.8 0.8
+
+newmtl Iron
+Kd 0.8 0.8 0.8
