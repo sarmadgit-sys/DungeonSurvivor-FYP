@@ -1,0 +1,318 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03c3d01d0c953b340b20ad213b15f68f, type: 3}
+  m_Name: FungalOgreConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Enemies.FungalOgreConfig
+  displayName: The Fungal Ogre
+  isBoss: 1
+  health: 400
+  moveSpeed: 2.6
+  turnSpeed: 180
+  essenceReward: 60
+  corpseDuration: 6
+  sounds:
+    spawn: {fileID: 0}
+    hurt: {fileID: 11400000, guid: c509dbf2f61bb874eafe7ebd35af1ae3, type: 2}
+    death: {fileID: 11400000, guid: f9e5b8f1f5def014e8ddbe984701b98d, type: 2}
+    deathLate: {fileID: 0}
+    deathLateDelay: 1.5
+    footstep: {fileID: 11400000, guid: 9cc4506081b7f274c97dedc705e2eaf6, type: 2}
+    footstepStride: 5
+    idleLoop: {fileID: 0}
+    attacks:
+    - animationState: FungalOgre_Roar
+      cue: {fileID: 11400000, guid: 469ce070c29e8bb4d80abcdc83f4c3c7, type: 2}
+      delays: []
+    - animationState: FungalOgre_Roar
+      cue: {fileID: 11400000, guid: 14220aa32d03868449fcb4cd59de7323, type: 2}
+      delays:
+      - 1.5798
+    - animationState: FungalOgre_ClubSmashCombo
+      cue: {fileID: 11400000, guid: 2fe3ac0d0ba650a48b2c17cd3c2d6b21, type: 2}
+      delays: []
+    - animationState: FungalOgre_ClubSmashCombo
+      cue: {fileID: 11400000, guid: 319a73ec67296fc4082dc2529704f1b7, type: 2}
+      delays:
+      - 0.57
+      - 1.33
+      - 2.2
+    - animationState: FungalOgre_LeapSlam
+      cue: {fileID: 11400000, guid: 2fe3ac0d0ba650a48b2c17cd3c2d6b21, type: 2}
+      delays: []
+    - animationState: FungalOgre_LeapSlam
+      cue: {fileID: 11400000, guid: 319a73ec67296fc4082dc2529704f1b7, type: 2}
+      delays:
+      - 1.17
+    - animationState: FungalOgre_GasAOE
+      cue: {fileID: 11400000, guid: cee514c33bde2bc4b86f5eeedfba45c6, type: 2}
+      delays: []
+    - animationState: FungalOgre_Tackle
+      cue: {fileID: 11400000, guid: 14220aa32d03868449fcb4cd59de7323, type: 2}
+      delays: []
+    bossMusic: {fileID: 11400000, guid: 6834aa8fd92c24344820f3689e193a55, type: 2}
+  introState: FungalOgre_Roar
+  introDuration: 2.633
+  introEffectTime: 0.6
+  introEffect:
+    prefab: {fileID: 4370003697273352760, guid: 75ac6bae839d95d4ea8c29cbe4201b72, type: 3}
+    bone: VFX_Mouth
+    forward: 0
+    scale: 2
+    followBone: 0
+    aimAlongHit: 0
+  attackCooldown: 1.2
+  attackTurnSpeed: 120
+  maxHeightDifference: 3
+  attacks:
+  - name: Club combo
+    animationState: FungalOgre_ClubSmashCombo
+    duration: 3.133
+    minRange: 0
+    maxRange: 4
+    weight: 3
+    turnUntil: 1.6
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Diagonal smash
+      time: 0.57
+      damage: 10
+      shape: 0
+      range: 3.8
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      shake: 0.3
+      shakeDuration: 0.35
+      effects:
+      - prefab: {fileID: 4497811912957951914, guid: b0fdde790446ecf47bdb68698f8de9ae, type: 3}
+        bone: VFX_WeaponTip_R
+        forward: 0
+        scale: 2.2
+        followBone: 0
+        aimAlongHit: 0
+    - label: Sweep
+      time: 1.33
+      damage: 10
+      shape: 0
+      range: 3.8
+      angle: 160
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      shake: 0.2
+      shakeDuration: 0.3
+      effects:
+      - prefab: {fileID: 4497811912957951914, guid: b0fdde790446ecf47bdb68698f8de9ae, type: 3}
+        bone: VFX_WeaponTip_R
+        forward: 0
+        scale: 2.2
+        followBone: 0
+        aimAlongHit: 0
+    - label: Overhead slam
+      time: 2.2
+      damage: 16
+      shape: 1
+      range: 2.6
+      angle: 140
+      forward: 2.6
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      shake: 0.6
+      shakeDuration: 0.5
+      effects:
+      - prefab: {fileID: 3111790434972411413, guid: 8d3465c04358bd34b98806266f4adff7, type: 3}
+        bone: 
+        forward: 2.6
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+      - prefab: {fileID: 8103733252335855055, guid: 805de2cbe1d39294e8ab13f87eec3576, type: 3}
+        bone: 
+        forward: 2.6
+        scale: 1.6
+        followBone: 0
+        aimAlongHit: 0
+      - prefab: {fileID: 4497811912957951914, guid: b0fdde790446ecf47bdb68698f8de9ae, type: 3}
+        bone: VFX_WeaponTip_R
+        forward: 0
+        scale: 2.6
+        followBone: 0
+        aimAlongHit: 0
+  - name: Leap slam
+    animationState: FungalOgre_LeapSlam
+    duration: 2.633
+    minRange: 5
+    maxRange: 12
+    weight: 2
+    turnUntil: 0.53
+    moveStart: 0.53
+    moveEnd: 1.17
+    maxMoveDistance: 7
+    stopShortOfPlayer: 2.4
+    landingWarning: {fileID: 5871292588639788424, guid: f424de7ef5b7f1c4498bcb0d268a3c66, type: 3}
+    hits:
+    - label: Take off
+      time: 0.53
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 8103733252335855055, guid: 805de2cbe1d39294e8ab13f87eec3576, type: 3}
+        bone: 
+        forward: 0
+        scale: 1.6
+        followBone: 0
+        aimAlongHit: 0
+    - label: Slam
+      time: 1.17
+      damage: 22
+      shape: 1
+      range: 2.8
+      angle: 140
+      forward: 1.5
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      shake: 1.0
+      shakeDuration: 0.7
+      effects:
+      - prefab: {fileID: 3111790434972411413, guid: 8d3465c04358bd34b98806266f4adff7, type: 3}
+        bone: 
+        forward: 1.5
+        scale: 1.7
+        followBone: 0
+        aimAlongHit: 0
+      - prefab: {fileID: 8103733252335855055, guid: 805de2cbe1d39294e8ab13f87eec3576, type: 3}
+        bone: 
+        forward: 1.5
+        scale: 2.2
+        followBone: 0
+        aimAlongHit: 0
+      - prefab: {fileID: 891306903852451341, guid: 4d51a4c509185184dbde59761ca98e9d, type: 3}
+        bone: 
+        forward: 1.5
+        scale: 1.5
+        followBone: 0
+        aimAlongHit: 0
+  - name: Tackle
+    animationState: FungalOgre_Tackle
+    duration: 2.133
+    minRange: 4
+    maxRange: 10
+    weight: 2
+    turnUntil: 0.37
+    moveStart: 0.37
+    moveEnd: 0.77
+    maxMoveDistance: 6
+    stopShortOfPlayer: 1
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Charge
+      time: 0.37
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 8103733252335855055, guid: 805de2cbe1d39294e8ab13f87eec3576, type: 3}
+        bone: 
+        forward: 0
+        scale: 1.5
+        followBone: 0
+        aimAlongHit: 0
+    - label: Shoulder hit
+      time: 0.77
+      damage: 18
+      shape: 0
+      range: 2.8
+      angle: 70
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      shake: 0.5
+      shakeDuration: 0.4
+      effects:
+      - prefab: {fileID: 4497811912957951914, guid: b0fdde790446ecf47bdb68698f8de9ae, type: 3}
+        bone: VFX_ChestFront
+        forward: 0
+        scale: 3.2
+        followBone: 0
+        aimAlongHit: 0
+  - name: Gas cloud
+    animationState: FungalOgre_GasAOE
+    duration: 2.767
+    minRange: 0
+    maxRange: 5
+    weight: 1.5
+    turnUntil: 0.7
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Spores (per second)
+      time: 0.7
+      damage: 8
+      shape: 1
+      range: 4.5
+      angle: 140
+      forward: 0
+      lastsFor: 1.2
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      screenEffect: {fileID: 3024751164353638614, guid: 356ba2e09024e2c499043b14ff027c2f, type: 3}
+      effects:
+      - prefab: {fileID: 3792046376647383514, guid: 6d59660fb4c5a9743b41ebd71693edeb, type: 3}
+        bone: VFX_Chest
+        forward: 0
+        scale: 2.35
+        followBone: 1
+        aimAlongHit: 0
+      - prefab: {fileID: 8103733252335855055, guid: 805de2cbe1d39294e8ab13f87eec3576, type: 3}
+        bone: 
+        forward: 0
+        scale: 1.8
+        followBone: 0
+        aimAlongHit: 0
+      - prefab: {fileID: 891306903852451341, guid: 4d51a4c509185184dbde59761ca98e9d, type: 3}
+        bone: 
+        forward: 0
+        scale: 1.8
+        followBone: 0
+        aimAlongHit: 0

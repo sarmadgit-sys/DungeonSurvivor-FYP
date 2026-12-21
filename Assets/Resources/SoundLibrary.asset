@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24b23c696855f8042ba8ddab596214d1, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Audio.SoundLibrary
+  footstep: {fileID: 11400000, guid: e79b96520ed56744a93eef989edb5c57, type: 2}
+  footstepStride: 2.2
+  jump: {fileID: 0}
+  land: {fileID: 11400000, guid: 413911d526568734dae5a2f1825863be, type: 2}
+  landMinAirTime: 0.35
+  dash: {fileID: 11400000, guid: 27bcbfb2f941cb242bd05379ed6f0695, type: 2}
+  swordSwing: {fileID: 11400000, guid: 1ed253d18ad198b48a26ea11807b33c2, type: 2}
+  swordHit: {fileID: 11400000, guid: 2c8db1a88c7a94b4da5fa7c02bf4af1f, type: 2}
+  defaultGunShot: {fileID: 11400000, guid: 6a3dd385290a3bb4b98af304fafe2e47, type: 2}
+  meterSlotFilled: {fileID: 11400000, guid: 13abdc81bcaa89a4ba89578830ee3f61, type: 2}
+  meterFull: {fileID: 11400000, guid: 1b061634b491a724c95b3fe9a2bdf45b, type: 2}
+  playerHurt: {fileID: 11400000, guid: 69829556f4807334db9b99835c0bac67, type: 2}
+  playerHurtVoice: {fileID: 11400000, guid: 366450bc3525cb64e94fb87435f202ee, type: 2}
+  playerDeath: {fileID: 11400000, guid: 20abf87f2ee8d4547a242b6bdf1e8c28, type: 2}
+  uiMove: {fileID: 11400000, guid: dfa10b9be0af4e445bc0ad69fc56496a, type: 2}
+  uiConfirm: {fileID: 11400000, guid: 882d1aaaeb4ac9c45b2b879686f316fb, type: 2}
+  uiAdjust: {fileID: 11400000, guid: 4f44cbed585be1a4c96bf2e4e1f91835, type: 2}
+  altarOpen: {fileID: 11400000, guid: 3c7824e6535c2a544abfc59c8ba4ecf5, type: 2}
+  cardBrowse: {fileID: 11400000, guid: 45012265277d7914aaca6120be6388f0, type: 2}
+  cardReroll: {fileID: 11400000, guid: 801369fa7779af1489fe8a0fe7e964d6, type: 2}
+  cardBought: {fileID: 11400000, guid: da104228c9f193a45a64845255d557f2, type: 2}
+  cardDenied: {fileID: 11400000, guid: 19aabf5ffa2c04c45b897b245119db48, type: 2}
+  portalEnter: {fileID: 11400000, guid: cd0eff7e2aaf70e4aa3875e84d14805f, type: 2}
+  ambienceArena: {fileID: 11400000, guid: d19f8d6adc52fa747b034cb889883486, type: 2}
+  ambienceHub: {fileID: 0}
+  musicMainMenu: {fileID: 11400000, guid: 1bdc4f58d259808478df6006c9be1a2a, type: 2}
+  musicHub: {fileID: 11400000, guid: 7c6915b527fe50f4baae6d9c7ad637ab, type: 2}
+  musicWaves: {fileID: 11400000, guid: aad7afd23959438499100966bd790f76, type: 2}
+  musicBoss: {fileID: 0}
+  stingVictory: {fileID: 11400000, guid: 09418d4e645d76e4bac479f5f907a512, type: 2}
+  stingGameOver: {fileID: 11400000, guid: 1420cc6b188ba5740b16607df54acca2, type: 2}

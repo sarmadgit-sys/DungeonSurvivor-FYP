@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 172dda4e7cf02d54eb6ca34cb487d5c5, type: 3}
+  m_Name: BlindAssassinConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Enemies.BlindAssassinConfig
+  displayName: Blind Assassin
+  isBoss: 0
+  health: 40
+  moveSpeed: 5
+  turnSpeed: 540
+  essenceReward: 6
+  corpseDuration: 3
+  sounds:
+    spawn: {fileID: 0}
+    hurt: {fileID: 11400000, guid: c875509f8770eb24aa8b2ae789542471, type: 2}
+    death: {fileID: 11400000, guid: ca3e631e1471f8e4f8905bd8e7eda633, type: 2}
+    deathLate: {fileID: 0}
+    deathLateDelay: 1.5
+    footstep: {fileID: 11400000, guid: c3264c7e9d83407489557fe8a0da9f70, type: 2}
+    footstepStride: 1.8
+    idleLoop: {fileID: 0}
+    attacks:
+    - animationState: BlindAssassin_ButterflyLeap
+      cue: {fileID: 11400000, guid: 17220b148b40ec74bb6158fcb25e832d, type: 2}
+      delays: []
+    - animationState: BlindAssassin_DaggerCombo
+      cue: {fileID: 11400000, guid: 022c9fa994d8adb4dbbbf11e44a833c2, type: 2}
+      delays: []
+    - animationState: BlindAssassin_StepSlash
+      cue: {fileID: 11400000, guid: 022c9fa994d8adb4dbbbf11e44a833c2, type: 2}
+      delays: []
+    bossMusic: {fileID: 0}
+  hitDamage: 6
+  attackRange: 1.8
+  hitRange: 2.2
+  hitAngle: 120
+  maxHeightDifference: 2
+  attackCooldown: 0.8
+  attackTurnSpeed: 240
+  attacks:
+  - animationState: BlindAssassin_DaggerCombo
+    duration: 2.067
+    hitTimes:
+    - 0.267
+    - 0.6
+    - 0.967
+    - 1.433
+    moveStart: 0
+    moveEnd: 0
+    moveDistance: 0
+  - animationState: BlindAssassin_StepSlash
+    duration: 1.6
+    hitTimes:
+    - 0.6
+    moveStart: 0.467
+    moveEnd: 0.6
+    moveDistance: 0.5
+  leapState: BlindAssassin_ButterflyLeap
+  leapDuration: 2.067
+  leapTakeOff: 0.4
+  leapLand: 1.067
+  leapMinRange: 3.5
+  leapMaxRange: 7
+  leapStopShort: 1.2
+  leapCooldown: 5
+  leapDamage: 12
+  leapHitRadius: 1.8
+  landingWarning: {fileID: 5871292588639788424, guid: f424de7ef5b7f1c4498bcb0d268a3c66, type: 3}
+  landingWarningScale: 1
+  eyeHeight: 1.4
+  targetHeight: 1.2

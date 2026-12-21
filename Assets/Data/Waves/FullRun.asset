@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95207cb410178984eadf5f3b13e94081, type: 3}
+  m_Name: FullRun
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Waves.RunLayout
+  rooms:
+  - label: Room 1 - Fungal Ogre
+    waves:
+    - goblinCount: 2
+      archerCount: 0
+      assassinCount: 0
+      boss: {fileID: 0}
+    - goblinCount: 2
+      archerCount: 1
+      assassinCount: 0
+      boss: {fileID: 0}
+    - goblinCount: 3
+      archerCount: 2
+      assassinCount: 0
+      boss: {fileID: 0}
+    - goblinCount: 4
+      archerCount: 2
+      assassinCount: 0
+      boss: {fileID: 0}
+    - goblinCount: 0
+      archerCount: 0
+      assassinCount: 0
+      boss: {fileID: 4682187540546704882, guid: d18e7a17892fc4542b855f6863b890dc, type: 3}
+    bossHealthMultiplier: 1
+    bossDamageMultiplier: 1
+  - label: Room 2 - Cinder Elemental
+    waves:
+    - goblinCount: 3
+      archerCount: 1
+      assassinCount: 1
+      boss: {fileID: 0}
+    - goblinCount: 3
+      archerCount: 2
+      assassinCount: 1
+      boss: {fileID: 0}
+    - goblinCount: 4
+      archerCount: 2
+      assassinCount: 1
+      boss: {fileID: 0}
+    - goblinCount: 4
+      archerCount: 2
+      assassinCount: 2
+      boss: {fileID: 0}
+    - goblinCount: 0
+      archerCount: 0
+      assassinCount: 0
+      boss: {fileID: 8931769633776417667, guid: af937dc87b463ec4fadefb1880c76def, type: 3}
+    bossHealthMultiplier: 1
+    bossDamageMultiplier: 1
+  - label: Room 3 - Mage
+    waves:
+    - goblinCount: 4
+      archerCount: 2
+      assassinCount: 1
+      boss: {fileID: 0}
+    - goblinCount: 4
+      archerCount: 3
+      assassinCount: 2
+      boss: {fileID: 0}
+    - goblinCount: 5
+      archerCount: 3
+      assassinCount: 2
+      boss: {fileID: 0}
+    - goblinCount: 5
+      archerCount: 3
+      assassinCount: 3
+      boss: {fileID: 0}
+    - goblinCount: 0
+      archerCount: 0
+      assassinCount: 0
+      boss: {fileID: 4121191864074861215, guid: dc47055811213e44fb35b25416990593, type: 3}
+    bossHealthMultiplier: 1
+    bossDamageMultiplier: 1
+  - label: Room 4 - Mage (final boss, tougher)
+    waves:
+    - goblinCount: 5
+      archerCount: 3
+      assassinCount: 2
+      boss: {fileID: 0}
+    - goblinCount: 5
+      archerCount: 4
+      assassinCount: 3
+      boss: {fileID: 0}
+    - goblinCount: 6
+      archerCount: 4
+      assassinCount: 3
+      boss: {fileID: 0}
+    - goblinCount: 6
+      archerCount: 4
+      assassinCount: 4
+      boss: {fileID: 0}
+    - goblinCount: 0
+      archerCount: 0
+      assassinCount: 0
+      boss: {fileID: 4121191864074861215, guid: dc47055811213e44fb35b25416990593, type: 3}
+    bossHealthMultiplier: 1.25
+    bossDamageMultiplier: 1.15

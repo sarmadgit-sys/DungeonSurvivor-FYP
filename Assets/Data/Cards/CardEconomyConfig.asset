@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c1fb2e25744fc9479c99509e70c2ccc, type: 3}
+  m_Name: CardEconomyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Cards.CardEconomyConfig
+  commonCost: 30
+  rareCost: 70
+  legendaryCost: 150
+  normalOdds:
+    common: 60
+    rare: 30
+    legendary: 10
+  bossPrepOdds:
+    common: 35
+    rare: 45
+    legendary: 20
+  ownedStackWeight: 0.6
+  guaranteedCard: {fileID: 11400000, guid: 47724f27382bb1a48aacdee00fb484be, type: 2}
+  guaranteeByOffer: 2
+  lifeStealCapPercent: 30
+  lifeStealMaxHealPercent: 10
+  dashCooldownFloor: 1.2
+  secondWindSpeedBonus: 0.2
+  secondWindDamageTaken: 0.7
+  lastStandInvulnerability: 1
+  freeShotEvery: 3
