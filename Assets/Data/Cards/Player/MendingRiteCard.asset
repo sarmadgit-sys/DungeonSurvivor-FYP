@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4386a7a56a86244893b4ac9bfcce171, type: 3}
+  m_Name: MendingRiteCard
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Cards.CardDefinition
+  id: mending_rite
+  displayName: Mending Rite
+  descriptionTemplate: Heal {value}% of your max health now. Price doubles each time
+  unit: '%'
+  category: 0
+  rarity: 1
+  cost: 40
+  statType: 20
+  firstStackValue: 25
+  decayRate: 1
+  maxStacks: 99
+  hardCap: 0
+  killHeal: 0
+  bossPrepOnly: 1
+  costGrowth: 2
+  showTotal: 0
+  isImplemented: 1

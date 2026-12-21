@@ -1,0 +1,76 @@
+
+.mm-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    background-color: rgb(8, 10, 16);
+    background-image: url("project://database/Assets/UI/Art/MainMenu_Background.png");
+    -unity-background-scale-mode: scale-and-crop;
+    -unity-background-image-tint-color: var(--menu-background-tint);
+}
+
+.mm-logo {
+    position: absolute;
+    top: 270px;
+    width: 633px;
+    height: 173px;
+    background-image: url("project://database/Assets/UI/Art/Logo_DungeonSurvivor.png");
+}
+
+.mm-list {
+    position: absolute;
+    top: 618px;
+    align-items: center;
+}
+
+.mm-item {
+    width: var(--menu-item-width);
+    height: var(--menu-item-row-height);
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-font-definition: var(--font-body);
+    font-size: var(--menu-item-font-size);
+    color: var(--color-text);
+    -unity-text-align: middle-center;
+    letter-spacing: var(--menu-item-letter-spacing);
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+
+    background-image: var(--menu-band-image);
+    background-size: var(--menu-band-size);
+    background-position: center;
+    background-repeat: no-repeat;
+    -unity-background-image-tint-color: var(--color-band-idle);
+
+    scale: 1 1;
+    transition-property: scale, text-shadow, opacity, -unity-background-image-tint-color;
+    transition-duration: var(--menu-item-transition);
+    transition-timing-function: ease-out;
+}
+
+.mm-item:hover,
+.mm-item:active,
+.mm-item:focus {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.mm-item--selected {
+    scale: var(--menu-item-hover-scale) var(--menu-item-hover-scale);
+    text-shadow: 0 3px var(--glow-blur) var(--color-glow);
+}
+
+.mm-item--pressed {
+    scale: var(--menu-item-pressed-scale) var(--menu-item-pressed-scale);
+    text-shadow: 0 0 var(--glow-blur-pressed) var(--color-glow-pressed);
+    -unity-background-image-tint-color: var(--color-band-pressed);
+    transition-duration: var(--menu-item-press-transition);
+}
+
+.mm-item:disabled {
+    opacity: var(--menu-item-disabled-opacity);
+}

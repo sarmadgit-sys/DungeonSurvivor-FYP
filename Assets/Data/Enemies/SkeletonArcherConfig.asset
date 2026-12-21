@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7beb010a5b0aade448c0c3c10fb60f7c, type: 3}
+  m_Name: SkeletonArcherConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Enemies.SkeletonArcherConfig
+  displayName: Enemy
+  isBoss: 0
+  health: 20
+  moveSpeed: 3.5
+  turnSpeed: 360
+  essenceReward: 6
+  corpseDuration: 3
+  sounds:
+    spawn: {fileID: 0}
+    hurt: {fileID: 11400000, guid: c0235f249b8614445bc2696c998937e9, type: 2}
+    death: {fileID: 11400000, guid: a12fab45ad849b240a94c97e6822018d, type: 2}
+    deathLate: {fileID: 0}
+    deathLateDelay: 1.5
+    footstep: {fileID: 11400000, guid: 83f609814008930439abe6f15d9fe206, type: 2}
+    footstepStride: 1.6
+    idleLoop: {fileID: 0}
+    attacks:
+    - animationState: SkeletonArcher_ArrowShoot
+      cue: {fileID: 11400000, guid: 55e28efa4f14b9c4fa4dab1ee24edcc8, type: 2}
+      delays: []
+    - animationState: SkeletonArcher_ArrowShoot
+      cue: {fileID: 11400000, guid: b5184e29a7a440b45ae2e20ed77d89ad, type: 2}
+      delays:
+      - 1.233
+    - animationState: SkeletonArcher_BowMelee
+      cue: {fileID: 11400000, guid: 1ed253d18ad198b48a26ea11807b33c2, type: 2}
+      delays: []
+    bossMusic: {fileID: 0}
+  shootRange: 18
+  retreatDistance: 7
+  retreatSpeed: 2.5
+  arrowPrefab: {fileID: 6375490396352952284, guid: 93316a0798cc15745805fddd44e189f1, type: 3}
+  arrowDamage: 10
+  arrowSpeed: 24
+  shootCooldown: 2
+  firstShotDelay: 1
+  aimTurnSpeed: 240
+  aimLead: 0.5
+  shootState: SkeletonArcher_ArrowShoot
+  shootDuration: 2.167
+  releaseTime: 1.233
+  releaseOffset: {x: -0.14, y: 1.35, z: 0.7}
+  targetHeight: 1.1
+  meleeDamage: 6
+  meleeStartRange: 2
+  meleeHitRange: 2
+  meleeHitAngle: 120
+  maxHeightDifference: 2
+  meleeState: SkeletonArcher_BowMelee
+  meleeDuration: 1.5
+  meleeHitTime: 0.467
+  meleeCooldown: 1

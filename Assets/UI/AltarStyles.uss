@@ -1,0 +1,204 @@
+
+
+.alt-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--altar-dim);
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.2s;
+}
+
+.alt-root--open {
+    opacity: 1;
+}
+
+.alt-timer {
+    -unity-font-definition: var(--font-menu);
+    font-size: 28px;
+    color: var(--color-text);
+    text-shadow: 0 2px 6px var(--color-text-shadow);
+    margin: 0 0 8px 0;
+}
+
+.alt-pending {
+    -unity-font-definition: var(--font-menu);
+    font-size: 19px;
+    color: var(--altar-owned-color);
+    margin: 0;
+}
+
+.alt-hint {
+    -unity-font-definition: var(--font-menu);
+    font-size: 17px;
+    color: rgba(255, 255, 255, 0.55);
+    margin: 56px 0 0 0;
+}
+
+.alt-cards {
+    margin-top: 32px;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.alt-card {
+    width: var(--altar-card-width);
+    height: var(--altar-card-height);
+    margin: 0 30px;
+
+    opacity: 0;
+    translate: 0 60px;
+    scale: 0.95 0.95;
+    transition-property: opacity, translate, scale;
+    transition-duration: 0.22s;
+    transition-timing-function: ease-out-cubic;
+}
+
+.alt-root--open .alt-card {
+    opacity: 1;
+    translate: 0 var(--altar-unselected-drop);
+    scale: var(--altar-unselected-scale) var(--altar-unselected-scale);
+}
+
+.alt-root--open .alt-card--selected {
+    translate: 0 0;
+    scale: var(--altar-selected-scale) var(--altar-selected-scale);
+}
+
+.alt-root--open .alt-card--locked {
+    opacity: var(--altar-locked-opacity);
+}
+
+.alt-card--delay1 { transition-delay: 0.07s; }
+.alt-card--delay2 { transition-delay: 0.14s; }
+
+.alt-card-glow {
+    position: absolute;
+    left: -32px;
+    top: -32px;
+    right: -32px;
+    bottom: -32px;
+    background-image: url("project://database/Assets/UI/Art/UI_CardGlow.png");
+    -unity-slice-left: 54;
+    -unity-slice-right: 54;
+    -unity-slice-top: 54;
+    -unity-slice-bottom: 54;
+    -unity-background-image-tint-color: var(--glow-common);
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.18s;
+}
+
+.alt-rarity-rare .alt-card-glow { -unity-background-image-tint-color: var(--glow-rare); }
+.alt-rarity-legendary .alt-card-glow { -unity-background-image-tint-color: var(--glow-legendary); }
+
+.alt-card--selected .alt-card-glow {
+    opacity: 1;
+}
+
+.alt-card-header {
+    height: var(--altar-header-height);
+    align-items: center;
+    justify-content: center;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.alt-card-icon {
+    width: 130px;
+    height: 130px;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.alt-cat-player .alt-card-header { background-image: url("project://database/Assets/UI/Art/Card_Header_Player.png"); }
+.alt-cat-sword  .alt-card-header { background-image: url("project://database/Assets/UI/Art/Card_Header_Sword.png"); }
+.alt-cat-gun    .alt-card-header { background-image: url("project://database/Assets/UI/Art/Card_Header_Gun.png"); }
+
+.alt-cat-player .alt-card-icon { background-image: url("project://database/Assets/UI/Art/Card_Icon_Player.png"); }
+.alt-cat-sword  .alt-card-icon { background-image: url("project://database/Assets/UI/Art/Card_Icon_Sword.png"); }
+.alt-cat-gun    .alt-card-icon { background-image: url("project://database/Assets/UI/Art/Card_Icon_Gun.png"); }
+
+.alt-card-body {
+    flex-grow: 1;
+    align-items: center;
+    padding: 0 30px 22px 30px;
+    background-color: var(--altar-card-body);
+    border-bottom-left-radius: var(--altar-card-radius);
+    border-bottom-right-radius: var(--altar-card-radius);
+}
+
+.alt-brush {
+    width: 100%;
+    height: 10px;
+    margin: 12px 0;
+    background-image: url("project://database/Assets/UI/Art/Card_Brush.png");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.alt-brush--top {
+    margin-top: 14px;
+}
+
+.alt-title {
+    -unity-font-definition: var(--font-menu);
+    font-size: 30px;
+    color: var(--color-text);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 18px 0 14px 0;
+}
+
+.alt-description {
+    -unity-font-definition: var(--font-menu);
+    font-size: 21px;
+    color: var(--menu-body-color);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0;
+}
+
+.alt-flex {
+    flex-grow: 1;
+}
+
+.alt-owned {
+    -unity-font-definition: var(--font-menu);
+    font-size: 18px;
+    color: var(--altar-owned-color);
+    margin: 0;
+}
+
+.alt-cost {
+    -unity-font-definition: var(--font-menu);
+    font-size: 24px;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.alt-card--locked .alt-cost {
+    color: var(--altar-cost-locked);
+}
+
+.alt-card-frame {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    border-width: 2px;
+    border-color: var(--rarity-common);
+    border-radius: var(--altar-card-radius);
+    transition-property: border-color;
+    transition-duration: 0.15s;
+}
+
+.alt-rarity-rare .alt-card-frame { border-color: var(--rarity-rare); border-width: 3px; }
+.alt-rarity-legendary .alt-card-frame { border-color: var(--rarity-legendary); border-width: 3px; }
+
+.alt-card--denied .alt-card-frame {
+    border-color: var(--altar-cost-locked);
+}

@@ -1,0 +1,65 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/AltarStyles.uss" />
+    <!-- The Altar card shop, over the dimmed live game. Three identical cards;
+         AltarUI fills them in and adds category / rarity / state classes. -->
+    <ui:VisualElement name="AltarRoot" class="alt-root">
+        <ui:Label name="TimerLabel" text="Next wave in 10" class="alt-timer" />
+        <ui:Label name="PendingLabel" text="+1 more upgrade waiting" class="alt-pending" />
+
+        <ui:VisualElement name="CardsRow" class="alt-cards">
+            <ui:VisualElement name="Card0" class="alt-card">
+                <ui:VisualElement class="alt-card-glow" picking-mode="Ignore" />
+                <ui:VisualElement class="alt-card-header" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-card-icon" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-body" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-brush alt-brush--top" picking-mode="Ignore" />
+                    <ui:Label name="TitleLabel" text="Card Title" class="alt-title" picking-mode="Ignore" />
+                    <ui:Label name="DescriptionLabel" text="Description" class="alt-description" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-flex" picking-mode="Ignore" />
+                    <ui:Label name="OwnedLabel" text="Owned x1" class="alt-owned" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-brush" picking-mode="Ignore" />
+                    <ui:Label name="CostLabel" text="10 Essence" class="alt-cost" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-frame" picking-mode="Ignore" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="Card1" class="alt-card">
+                <ui:VisualElement class="alt-card-glow" picking-mode="Ignore" />
+                <ui:VisualElement class="alt-card-header" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-card-icon" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-body" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-brush alt-brush--top" picking-mode="Ignore" />
+                    <ui:Label name="TitleLabel" text="Card Title" class="alt-title" picking-mode="Ignore" />
+                    <ui:Label name="DescriptionLabel" text="Description" class="alt-description" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-flex" picking-mode="Ignore" />
+                    <ui:Label name="OwnedLabel" text="Owned x1" class="alt-owned" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-brush" picking-mode="Ignore" />
+                    <ui:Label name="CostLabel" text="10 Essence" class="alt-cost" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-frame" picking-mode="Ignore" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="Card2" class="alt-card">
+                <ui:VisualElement class="alt-card-glow" picking-mode="Ignore" />
+                <ui:VisualElement class="alt-card-header" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-card-icon" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-body" picking-mode="Ignore">
+                    <ui:VisualElement class="alt-brush alt-brush--top" picking-mode="Ignore" />
+                    <ui:Label name="TitleLabel" text="Card Title" class="alt-title" picking-mode="Ignore" />
+                    <ui:Label name="DescriptionLabel" text="Description" class="alt-description" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-flex" picking-mode="Ignore" />
+                    <ui:Label name="OwnedLabel" text="Owned x1" class="alt-owned" picking-mode="Ignore" />
+                    <ui:VisualElement class="alt-brush" picking-mode="Ignore" />
+                    <ui:Label name="CostLabel" text="10 Essence" class="alt-cost" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement class="alt-card-frame" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:Label name="HintLabel" text="&#x2190; &#x2192;  choose     Enter / Double-click  buy     G  close" class="alt-hint" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

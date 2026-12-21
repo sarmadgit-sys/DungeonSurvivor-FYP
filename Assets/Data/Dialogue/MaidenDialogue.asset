@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d13d2b50a9b24a3448319905d804e895, type: 3}
+  m_Name: MaidenDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.UI.DialogueData
+  speakerName: The Maiden
+  greeting: You wake again, Knight. Ask, and I will tell you what I can.
+  topics:
+  - title: Who are you?
+    lines:
+    - I am the Maiden. I keep this Sanctuary, the one quiet place left in the dungeon.
+    - A curse binds you, Knight. You cannot truly die. When you fall, you wake here,
+      on the circle at my feet, with nothing.
+    - The dungeon shifts and fills with the cursed. Survive its waves and its masters,
+      and perhaps the curse will break.
+  - title: The Sanctuary
+    lines:
+    - Nothing from below can reach you in this hall.
+    - To the east lies the weapons room. Stand before a gun and press G to take it.
+    - 'The revolver: six heavy shots. The rifle: many light shots, fired fast, but
+      it pulls wide. The shotgun: a spray of pellets, deadly up close, weak beyond
+      fifteen paces.'
+    - To the north, the portal. Stand before it and press G to enter the arena. Its
+      waves await you there, and the masters who rule them.
+    - Between battles an Altar offers you three gifts. Buy one with Essence, taken
+      from the fallen.
+  - title: How to fight
+    lines:
+    - 'Move with W, A, S and D. Space to jump. Shift to dash: while you dash, blows
+      pass through you.'
+    - Your sword never leaves your hand. Click to strike, and keep clicking or hold
+      to chain all four blows.
+    - Your gun carries no bullets. Every sword strike that lands fills your Charge
+      Meter, and each filled slot is one shot. Right click to fire.
+    - No potion or spring will mend you down there. Only the Altar's gifts can heal
+      you.
+  farewellLabel: Farewell

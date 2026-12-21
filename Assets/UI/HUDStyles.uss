@@ -1,0 +1,355 @@
+
+.hud-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hud-emblem {
+    position: absolute;
+    left: 57px;
+    top: 49px;
+    width: 103px;
+    height: 118px;
+    transition-property: scale;
+    transition-duration: 0.12s;
+    transition-timing-function: ease-out;
+}
+
+.hud-emblem--ready {
+    scale: var(--hud-emblem-ready-scale) var(--hud-emblem-ready-scale);
+}
+
+.hud-emblem-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.hud-emblem-backing {
+    background-image: url("project://database/Assets/UI/Art/HUD_Emblem_Full.png");
+    -unity-background-image-tint-color: var(--hud-emblem-backing);
+}
+
+.hud-emblem-empty {
+    background-image: url("project://database/Assets/UI/Art/HUD_Emblem_Empty.png");
+}
+
+.hud-emblem-fill-clip {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.hud-emblem-full {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 103px;
+    height: 118px;
+    background-image: url("project://database/Assets/UI/Art/HUD_Emblem_Full.png");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.hud-bar {
+    position: absolute;
+    background-color: var(--hud-bar-track);
+    border-width: 2px;
+    border-color: var(--hud-bar-border);
+}
+
+.hud-health-bar {
+    left: 182px;
+    top: 85px;
+    width: 360px;
+    height: 22px;
+}
+
+.hud-bar-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    -unity-background-scale-mode: stretch-to-fill;
+    transition-property: width;
+    transition-duration: 0.15s;
+    transition-timing-function: ease-out;
+}
+
+.hud-health-fill {
+    background-image: var(--hud-bar-red);
+}
+
+.hud-pips {
+    position: absolute;
+    left: 182px;
+    top: 113px;
+    width: 360px;
+    height: 14px;
+    flex-direction: row;
+}
+
+.hud-pip {
+    flex-grow: 1;
+    margin-right: 4px;
+    background-color: var(--hud-pip-empty);
+    border-width: 1px;
+    border-color: var(--hud-bar-border);
+    -unity-background-scale-mode: stretch-to-fill;
+    transition-property: scale, border-color;
+    transition-duration: 0.12s;
+    transition-timing-function: ease-out;
+}
+
+.hud-pip--pulse {
+    scale: var(--hud-pip-pulse-scale-x) var(--hud-pip-pulse-scale-y);
+    border-color: var(--hud-pip-pulse-border);
+}
+
+.hud-pip--last {
+    margin-right: 0;
+}
+
+.hud-pip--filled {
+    background-image: var(--hud-bar-blue);
+}
+
+.hud-run-info {
+    position: absolute;
+    right: 57px;
+    top: 49px;
+    align-items: flex-end;
+}
+
+.hud-text {
+    -unity-font-definition: var(--font-body);
+    font-size: var(--hud-text-small);
+    color: var(--color-text);
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+    -unity-text-align: middle-right;
+    margin: 0;
+    padding: 0;
+}
+
+.hud-text-large {
+    font-size: var(--hud-text-large);
+    margin-bottom: 4px;
+}
+
+.hud-center-anchor {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+}
+
+.hud-cross {
+    position: absolute;
+    background-color: var(--hud-crosshair);
+}
+
+.hud-cross-left  { left: -37px; top: -22px; width: 21px; height: 4px; }
+.hud-cross-dot   { left: -2px;  top: -22px; width: 4px;  height: 4px; }
+.hud-cross-right { left: 16px;  top: -22px; width: 21px; height: 4px; }
+.hud-cross-stem  { left: -2px;  top: -4px;  width: 4px;  height: 21px; }
+
+.hud-enemy-bar {
+    position: absolute;
+    left: -122px;
+    top: 52px;
+    width: 245px;
+    height: 3px;
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 0.1s;
+}
+
+.hud-enemy-bar--visible {
+    opacity: 1;
+}
+
+.hud-enemy-glow-track {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.hud-enemy-glow {
+    position: absolute;
+    left: -5px;
+    right: -5px;
+    top: -5px;
+    bottom: -5px;
+    background-image: url("project://database/Assets/UI/Art/HUD_LineGlow.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: var(--hud-enemy-glow);
+}
+
+.hud-enemy-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: var(--hud-enemy-bar);
+}
+
+.hud-enemy-dot {
+    position: absolute;
+    right: -5px;
+    top: -3px;
+    width: 9px;
+    height: 9px;
+    border-radius: 5px;
+    background-color: var(--hud-enemy-bar);
+}
+
+.hud-upgrades {
+    color: var(--altar-owned-color);
+    margin-top: 6px;
+}
+
+.hud-countdown {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 40px;
+    align-items: center;
+    opacity: 0;
+}
+
+.hud-countdown--visible {
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 0.3s;
+}
+
+.hud-countdown-caption {
+    -unity-font-definition: var(--font-body);
+    font-size: var(--hud-countdown-caption-size);
+    color: var(--color-text);
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+}
+
+.hud-countdown-number {
+    -unity-font-definition: var(--font-title);
+    font-size: var(--hud-countdown-size);
+    color: var(--color-text);
+    text-shadow: 0 3px 6px var(--color-text-shadow);
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    transition-property: scale, color;
+    transition-duration: 0.12s;
+    transition-timing-function: ease-out;
+}
+
+.hud-countdown--thump {
+    scale: var(--hud-countdown-thump-scale) var(--hud-countdown-thump-scale);
+}
+
+.hud-countdown--urgent {
+    color: var(--hud-countdown-urgent);
+}
+
+.hud-countdown--boss .hud-countdown-caption {
+    color: var(--hud-countdown-boss);
+}
+
+.hud-boss {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 36px;
+    align-items: center;
+    opacity: 0;
+    translate: 0 -20px;
+    transition-property: opacity, translate;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out;
+}
+
+.hud-boss--visible {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.hud-boss-name {
+    -unity-font-definition: var(--font-title);
+    font-size: var(--hud-boss-name-size);
+    color: var(--hud-boss-name-color);
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+    -unity-text-align: middle-center;
+    margin: 0 0 6px 0;
+    padding: 0;
+}
+
+.hud-boss-bar {
+    position: relative;
+    width: var(--hud-boss-bar-width);
+    height: var(--hud-boss-bar-height);
+}
+
+.hud-boss-fill {
+    background-image: var(--hud-bar-red);
+}
+
+.hud-boss-lag {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: var(--hud-boss-lag);
+    transition-property: width;
+    transition-duration: 0.6s;
+    transition-delay: 0.4s;
+    transition-timing-function: ease-in-out;
+}
+
+.hud-boss-title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 28%;
+    -unity-font-definition: var(--font-title);
+    font-size: var(--hud-boss-title-size);
+    color: var(--hud-boss-name-color);
+    text-shadow: 0 4px 10px var(--color-text-shadow);
+    -unity-text-align: middle-center;
+    opacity: 0;
+    scale: 0.9 0.9;
+    transition-property: opacity, scale;
+    transition-duration: 0.8s;
+    transition-timing-function: ease-out;
+}
+
+.hud-boss-title--visible {
+    opacity: 1;
+    scale: 1 1;
+}
+
+.hud-countdown-hint {
+    -unity-font-definition: var(--font-body);
+    font-size: var(--hud-countdown-hint-size);
+    color: var(--hud-countdown-hint);
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+    -unity-text-align: middle-center;
+    margin: 2px 0 0 0;
+    padding: 0;
+}

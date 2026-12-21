@@ -1,0 +1,499 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b988d8cba4128d04aa1ed903f9711491, type: 3}
+  m_Name: MageConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Enemies.MageConfig
+  displayName: The Mage
+  isBoss: 1
+  health: 500
+  moveSpeed: 3
+  turnSpeed: 180
+  essenceReward: 90
+  corpseDuration: 6
+  sounds:
+    spawn: {fileID: 11400000, guid: 430ca7bebc437e642a04c1b6419280c8, type: 2}
+    hurt: {fileID: 0}
+    death: {fileID: 11400000, guid: e9c5b6e96cc37d143a872f264db96662, type: 2}
+    deathLate: {fileID: 0}
+    deathLateDelay: 1.5
+    footstep: {fileID: 0}
+    footstepStride: 1.8
+    idleLoop: {fileID: 0}
+    attacks:
+    - animationState: Spellcaster_StaffLightRay
+      cue: {fileID: 11400000, guid: 39fea11079abf694382bab1675490d58, type: 2}
+      delays: []
+    - animationState: Spellcaster_HaloBarrage
+      cue: {fileID: 11400000, guid: 4b0a32c893c44864c9513c81e13e55b5, type: 2}
+      delays: []
+    - animationState: Spellcaster_HaloRain
+      cue: {fileID: 11400000, guid: 712e67f7f220c3343a481b99f6310846, type: 2}
+      delays: []
+    - animationState: Spellcaster_HaloRain
+      cue: {fileID: 11400000, guid: 8318d022d09720443ba79b28aba2746c, type: 2}
+      delays:
+      - 2
+    - animationState: Spellcaster_Roar
+      cue: {fileID: 11400000, guid: e9c5b6e96cc37d143a872f264db96662, type: 2}
+      delays: []
+    - animationState: Spellcaster_TeleportStart
+      cue: {fileID: 11400000, guid: 27c76ce4eac02464e82bb699381fbc63, type: 2}
+      delays: []
+    bossMusic: {fileID: 11400000, guid: 938763973ee706649b04390a1123b426, type: 2}
+  introState: Spellcaster_Roar
+  introDuration: 2.4
+  introEffectTime: 0.633
+  introEffect:
+    prefab: {fileID: 4370003697273352760, guid: 75ac6bae839d95d4ea8c29cbe4201b72, type: 3}
+    bone: VFX_Chest
+    forward: 0
+    scale: 1.5
+    followBone: 0
+    aimAlongHit: 0
+  attackCooldown: 1.4
+  attackTurnSpeed: 150
+  maxHeightDifference: 3
+  attacks:
+  - name: Staff light ray
+    animationState: Spellcaster_StaffLightRay
+    duration: 2.467
+    minRange: 5
+    maxRange: 16
+    weight: 3
+    turnUntil: 1.7
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Beam (RayStart..RayEnd)
+      time: 0.667
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 1.067
+      sweepFrom: 0
+      sweepTo: 0
+      action: LightRay
+      effects:
+      - prefab: {fileID: 2815994692701578701, guid: 7eb6bf04403f1a7409e064f572bf082c, type: 3}
+        bone: VFX_StaffOrb
+        forward: 0
+        scale: 1.2
+        followBone: 1
+        aimAlongHit: 0
+  - name: Halo barrage
+    animationState: Spellcaster_HaloBarrage
+    duration: 3.467
+    minRange: 0
+    maxRange: 18
+    weight: 3
+    turnUntil: 2.2
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Ray 1
+      time: 0.8
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_1
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray 2
+      time: 1.0666667
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_2
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray 3
+      time: 1.3333334
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_3
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray 4
+      time: 1.6
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_4
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray 5
+      time: 1.8666667
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_5
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray 6
+      time: 2.1333334
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: BarrageRay
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_HaloRing_6
+        forward: 0
+        scale: 0.9
+        followBone: 0
+        aimAlongHit: 0
+  - name: Halo rain
+    animationState: Spellcaster_HaloRain
+    duration: 3.2
+    minRange: 8
+    maxRange: 30
+    weight: 2
+    turnUntil: 0.6
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Halo tilts (glow until the fall)
+      time: 0.6
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 1.4
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 2815994692701578701, guid: 7eb6bf04403f1a7409e064f572bf082c, type: 3}
+        bone: VFX_Halo
+        forward: 0
+        scale: 3
+        followBone: 1
+        aimAlongHit: 0
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_Halo
+        forward: 0
+        scale: 3
+        followBone: 0
+        aimAlongHit: 0
+    - label: Mark the spots
+      time: 0.8
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: MarkRain
+      effects: []
+    - label: Ray up 1
+      time: 0.8
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: RayUp
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_Halo
+        forward: 0
+        scale: 3
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray up 2
+      time: 1.067
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: RayUp
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_Halo
+        forward: 0
+        scale: 3
+        followBone: 0
+        aimAlongHit: 0
+    - label: Ray up 3
+      time: 1.333
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: RayUp
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: VFX_Halo
+        forward: 0
+        scale: 3
+        followBone: 0
+        aimAlongHit: 0
+    - label: Pillars fall
+      time: 2
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: RainFall
+      shake: 0.5
+      shakeDuration: 0.6
+      effects: []
+  keepAwayMin: 7
+  keepAwayMax: 13
+  lightRayTrackSpeed: 3
+  barrageTrackSpeed: 4
+  aimHeight: 1
+  beamPrefab: {fileID: 2090486548712175487, guid: 3dfb476dc4616b1408a794f57aeaa135, type: 3}
+  rayLength: 30
+  staffBone: VFX_StaffOrb
+  lightRayDamagePerSecond: 30
+  lightRayWidth: 0.6
+  lightRayHitRadius: 0.6
+  barrageRayDamage: 8
+  barrageRayWidth: 0.5
+  barrageRayHitRadius: 0.7
+  barrageRayLife: 0.4
+  rainPillars: 5
+  rainPillarsHalfHealth: 8
+  rainSpread: 5
+  rainRadius: 1.6
+  rainDamage: 20
+  rainWarningPrefab: {fileID: 5871292588639788424, guid: f424de7ef5b7f1c4498bcb0d268a3c66, type: 3}
+  rainWarningScale: 1.5
+  rainImpactPrefab: {fileID: 6894415397985871978, guid: 77e9df130ae64ab4f9d0c61378ca2f52, type: 3}
+  rainImpactScale: 1.3
+  rainBeamWidth: 1.5
+  haloBone: VFX_Halo
+  teleportTriggerRange: 4
+  teleportDelay: 1.5
+  teleportCooldown: 6
+  teleportMinDistance: 10
+  teleportMaxDistance: 16
+  teleportOut:
+    name: Teleport out
+    animationState: Spellcaster_TeleportStart
+    duration: 1.133
+    minRange: 0
+    maxRange: 0
+    weight: 0
+    turnUntil: 0
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Charge
+      time: 0.3
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 6921886689446991458, guid: 38b654c6e5950aa4284633d6e7d408c4, type: 3}
+        bone: VFX_Chest
+        forward: 0
+        scale: 1
+        followBone: 0
+        aimAlongHit: 0
+    - label: Vanish
+      time: 1
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: Vanish
+      effects:
+      - prefab: {fileID: 6921886689446991458, guid: 38b654c6e5950aa4284633d6e7d408c4, type: 3}
+        bone: VFX_Chest
+        forward: 0
+        scale: 2
+        followBone: 0
+        aimAlongHit: 0
+  teleportIn:
+    name: Teleport in
+    animationState: Spellcaster_TeleportEnd
+    duration: 1.2
+    minRange: 0
+    maxRange: 0
+    weight: 0
+    turnUntil: 0.6
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Appear
+      time: 0.033
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: Appear
+      effects:
+      - prefab: {fileID: 6921886689446991458, guid: 38b654c6e5950aa4284633d6e7d408c4, type: 3}
+        bone: VFX_Chest
+        forward: 0
+        scale: 2
+        followBone: 0
+        aimAlongHit: 0
+    - label: Land
+      time: 0.6
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 1881836190438478777, guid: cfee38fd9b0318b4db8cdd9286f7814e, type: 3}
+        bone: 
+        forward: 0
+        scale: 1.2
+        followBone: 0
+        aimAlongHit: 0
+  halfHealthFraction: 0.5
+  halfHealthRoar:
+    name: Half-health roar
+    animationState: Spellcaster_Roar
+    duration: 2.4
+    minRange: 0
+    maxRange: 0
+    weight: 0
+    turnUntil: 0
+    moveStart: 0
+    moveEnd: 0
+    maxMoveDistance: 0
+    stopShortOfPlayer: 2
+    landingWarning: {fileID: 0}
+    hits:
+    - label: Roar
+      time: 0.633
+      damage: 0
+      shape: 0
+      range: 3.5
+      angle: 140
+      forward: 0
+      lastsFor: 0
+      sweepFrom: 0
+      sweepTo: 0
+      action: 
+      effects:
+      - prefab: {fileID: 4370003697273352760, guid: 75ac6bae839d95d4ea8c29cbe4201b72, type: 3}
+        bone: VFX_Chest
+        forward: 0
+        scale: 2
+        followBone: 0
+        aimAlongHit: 0
+  halfHealthCooldownMultiplier: 0.5

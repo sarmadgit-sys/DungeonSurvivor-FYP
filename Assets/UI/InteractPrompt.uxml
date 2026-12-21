@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MenuStyles.uss" />
+    <ui:Style src="project://database/Assets/UI/DialogueStyles.uss" />
+    <!-- Shared "press a key" prompt (InteractPrompt.cs). Never catches clicks
+         (picking-mode Ignore everywhere), it only shows text. -->
+    <ui:VisualElement name="PromptRoot" class="ds-prompt-root" picking-mode="Ignore">
+        <ui:VisualElement name="PromptBox" class="ds-prompt" picking-mode="Ignore">
+            <ui:VisualElement class="ds-panel-glow ds-prompt-glow" picking-mode="Ignore" />
+            <ui:VisualElement name="PromptKey" class="ds-prompt-key" picking-mode="Ignore">
+                <ui:Label name="PromptKeyLabel" text="E" class="ds-prompt-key-label" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label name="PromptText" text="Talk" class="ds-prompt-text" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

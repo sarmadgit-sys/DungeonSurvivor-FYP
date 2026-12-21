@@ -1,0 +1,21 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MenuStyles.uss" />
+    <ui:Style src="project://database/Assets/UI/DialogueStyles.uss" />
+    <!-- NPC dialogue box (DialogueUI.cs). The root covers the whole screen but
+         is transparent (no dim, the hall stays visible); picking-mode
+         "Position" still lets it catch clicks anywhere, which advance the line.
+         Topic buttons are added from code into DialogueTopics. -->
+    <ui:VisualElement name="DialogueRoot" class="ds-dlg-root" picking-mode="Position">
+        <ui:VisualElement name="DialogueBox" class="ds-panel ds-dlg-box">
+            <ui:VisualElement class="ds-panel-glow" picking-mode="Ignore" />
+            <ui:VisualElement class="ds-dlg-content">
+                <ui:Label name="DialogueSpeaker" text="The Maiden" class="ds-dlg-speaker" picking-mode="Ignore" />
+                <ui:VisualElement class="ds-dlg-rule" picking-mode="Ignore" />
+                <ui:Label name="DialogueText" text="..." class="ds-dlg-text" picking-mode="Ignore" />
+                <ui:VisualElement name="DialogueTopics" class="ds-dlg-topics" />
+                <ui:Label name="DialogueHint" text="" class="ds-dlg-hint" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

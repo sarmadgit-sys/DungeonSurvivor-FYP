@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d5996fc8aab11d4f9fb9610de994729, type: 3}
+  m_Name: GoblinCleaverConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Enemies.GoblinCleaverConfig
+  displayName: Enemy
+  isBoss: 0
+  health: 30
+  moveSpeed: 4
+  turnSpeed: 540
+  essenceReward: 6
+  corpseDuration: 3
+  sounds:
+    spawn: {fileID: 11400000, guid: 7d9ba1c4078592f4dac587134381ce7a, type: 2}
+    hurt: {fileID: 11400000, guid: 5fcdeb5c8d1d48541911b22394b92ccb, type: 2}
+    death: {fileID: 11400000, guid: 531adbb32520d08448aa9546b82c2566, type: 2}
+    deathLate: {fileID: 0}
+    deathLateDelay: 1.5
+    footstep: {fileID: 11400000, guid: 1a8c7f1c2b763674fadab9999bc75f8e, type: 2}
+    footstepStride: 1.4
+    idleLoop: {fileID: 0}
+    attacks:
+    - animationState: Goblin_MacheteSlash
+      cue: {fileID: 11400000, guid: b13c33b696a970d4d888c50722f6a7f8, type: 2}
+      delays: []
+    - animationState: Goblin_JumpAttack
+      cue: {fileID: 11400000, guid: b13c33b696a970d4d888c50722f6a7f8, type: 2}
+      delays: []
+    bossMusic: {fileID: 0}
+  contactDamage: 8
+  attackRange: 1.7
+  approachBuffer: 0.5
+  attackCooldown: 1
+  hitRange: 2.1
+  maxHeightDifference: 2
+  hitAngle: 120
+  attackTurnSpeed: 180
+  attacks:
+  - animationState: Goblin_MacheteSlash
+    duration: 2.167
+    hitTimes:
+    - 0.367
+    - 0.9
+    - 1.533
+  jumpChance: 0.02
+  jumpRollInterval: 0.25
+  jumpMinRange: 3.5
+  jumpMaxRange: 6.5
+  maxGoblinsJumpingAtOnce: 1
+  sharedJumpCooldown: 3
+  jumpCooldown: 8
+  jumpState: Goblin_JumpAttack
+  jumpDuration: 1.8
+  jumpTakeOff: 0.4
+  jumpLand: 0.9
+  jumpStopShort: 1
+  jumpDamage: 12
+  jumpHitRadius: 1.6
+  landingWarning: {fileID: 5871292588639788424, guid: f424de7ef5b7f1c4498bcb0d268a3c66, type: 3}
+  landingWarningScale: 0.9
+  eyeHeight: 0.9
+  targetHeight: 1.2

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c832ae28a48388c42a9a9ec9fd6863cc, type: 3}
+  m_Name: ShotgunConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DungeonSurvivor.Combat.GunConfig
+  displayName: Combat Shotgun
+  damage: 5
+  maxRange: 40
+  fireInterval: 0.9
+  meterSlots: 5
+  hitsPerSlot: 0
+  pelletsPerShot: 8
+  pelletSpread: 5
+  baseSpread: 0
+  spreadPerShot: 0
+  maxSpread: 0
+  spreadRecovery: 10
+  falloffStart: 8
+  falloffEnd: 15
+  falloffMinMultiplier: 0.15
+  armsIdleState: Shotgun_Idle
+  armsShootState: Shotgun_Shoot
+  viewKickScale: 1.4
+  muzzleFlash: {fileID: 7472730936310131314, guid: c9d9e5cc317a3d245aaa134b4521f0d6, type: 3}
+  fireSound: {fileID: 11400000, guid: 5424b2e7d6ba2ed44b48ef3cac80d511, type: 2}

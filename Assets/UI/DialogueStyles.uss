@@ -1,0 +1,135 @@
+
+.ds-dlg-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.ds-dlg-box {
+    flex-direction: column;
+    width: var(--panel-width);
+    height: auto;
+    min-height: 240px;
+    margin-bottom: 56px;
+}
+
+.ds-dlg-content {
+    flex-grow: 1;
+    padding: 26px 48px 18px 48px;
+    background-image: var(--menu-pattern);
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+.ds-dlg-speaker {
+    -unity-font-definition: var(--font-title);
+    font-size: 34px;
+    color: var(--menu-section-color);
+    letter-spacing: 2px;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+}
+
+.ds-dlg-rule {
+    width: 360px;
+    height: 3px;
+    margin-top: 4px;
+    margin-bottom: 14px;
+    background-image: url("project://database/Assets/UI/Art/UI_Line.png");
+    -unity-background-scale-mode: stretch-to-fill;
+    -unity-background-image-tint-color: var(--menu-underline);
+}
+
+.ds-dlg-text {
+    -unity-font-definition: var(--font-menu);
+    font-size: 27px;
+    color: var(--menu-body-color);
+    white-space: normal;
+    margin: 0 0 12px 0;
+    padding: 0;
+}
+
+.ds-dlg-topics {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 4px;
+}
+
+.ds-dlg-topic {
+    width: 270px;
+    margin: 0 22px 16px 0;
+}
+
+.ds-dlg-topic .ds-row-label {
+    font-size: 24px;
+}
+
+.ds-dlg-hint {
+    -unity-font-definition: var(--font-menu);
+    font-size: 17px;
+    color: var(--menu-section-color);
+    -unity-text-align: middle-right;
+    margin: 4px 0 0 0;
+    padding: 0;
+}
+
+.ds-prompt-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: flex-end;
+    padding-bottom: 250px;
+}
+
+.ds-prompt {
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 30px 12px 16px;
+    background-color: var(--panel-bg);
+    background-image: var(--menu-pattern);
+    -unity-background-scale-mode: scale-and-crop;
+    border-width: 2px;
+    border-color: var(--panel-border);
+}
+
+.ds-prompt-glow {
+    opacity: 0.7;
+}
+
+.ds-prompt-key {
+    width: 46px;
+    height: 46px;
+    margin-right: 18px;
+    align-items: center;
+    justify-content: center;
+    border-width: 2px;
+    border-radius: 6px;
+    border-color: var(--menu-underline-selected);
+    background-color: rgba(85, 45, 160, 0.45);
+}
+
+.ds-prompt-key-label {
+    -unity-font-definition: var(--font-title);
+    font-size: 26px;
+    color: var(--color-text);
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 0 var(--glow-blur) var(--color-glow);
+}
+
+.ds-prompt-text {
+    -unity-font-definition: var(--font-menu);
+    font-size: 28px;
+    color: var(--color-text);
+    margin: 0;
+    padding: 0;
+    text-shadow: 0 2px 4px var(--color-text-shadow);
+}

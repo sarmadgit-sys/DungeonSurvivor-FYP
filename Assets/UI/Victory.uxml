@@ -1,0 +1,31 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MenuStyles.uss" />
+    <!-- The Game Over screen's twin: same panel, green "victory" variant, and
+         no portrait column (just the menu). -->
+    <ui:VisualElement name="VictoryRoot" class="ds-overlay">
+        <ui:VisualElement name="VictoryPanel" class="ds-panel ds-panel--victory">
+            <ui:VisualElement class="ds-panel-glow" picking-mode="Ignore" />
+            <ui:VisualElement class="ds-panel-content">
+                <ui:Label text="Victory" class="ds-title" />
+                <ui:VisualElement class="ds-title-rule" />
+                <ui:Label name="VictorySubtitle" text="The dungeon falls silent. You have survived." class="ds-subtitle" />
+                <ui:VisualElement class="ds-spacer" />
+                <ui:VisualElement name="PlayAgainRow" class="ds-row">
+                    <ui:Label text="Play Again" class="ds-row-label" picking-mode="Ignore" />
+                    <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                        <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:VisualElement name="VictoryMainMenuRow" class="ds-row">
+                    <ui:Label text="Main Menu" class="ds-row-label" picking-mode="Ignore" />
+                    <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                        <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,101 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MenuStyles.uss" />
+    <!-- Fixed-size panel over the dimmed (paused) game. The portrait on the
+         right is swapped per screen by PauseMenuUI. -->
+    <ui:VisualElement name="PauseRoot" class="ds-overlay">
+        <ui:VisualElement class="ds-panel">
+            <ui:VisualElement class="ds-panel-glow" picking-mode="Ignore" />
+            <ui:VisualElement class="ds-panel-content">
+                <ui:VisualElement name="PauseMainPanel" class="ds-screen">
+                    <ui:Label text="Paused" class="ds-title" />
+                    <ui:VisualElement class="ds-title-rule" />
+                    <ui:VisualElement name="ResumeRow" class="ds-row">
+                        <ui:Label text="Resume" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ProgressRow" class="ds-row">
+                        <ui:Label text="Progress" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="GuideRow" class="ds-row">
+                        <ui:Label text="Guide" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="SettingsRow" class="ds-row">
+                        <ui:Label text="Settings" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="QuitRow" class="ds-row">
+                        <ui:Label text="Quit to Main Menu" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="ProgressPanel" class="ds-screen">
+                    <ui:Label text="Progress" class="ds-title" />
+                    <ui:VisualElement class="ds-title-rule" />
+                    <ui:Label name="ProgressWave" text="Wave: -" class="ds-info" />
+                    <ui:Label name="ProgressEnemies" text="Enemies remaining: -" class="ds-info" />
+                    <ui:Label name="ProgressHealth" text="Health: -" class="ds-info" />
+                    <ui:Label name="ProgressEssence" text="Essence: -" class="ds-info" />
+                    <ui:Label name="ProgressCharge" text="Charge Meter: -" class="ds-info" />
+                    <ui:Label name="ProgressMelee" text="Melee Damage bonus: -" class="ds-info" />
+                    <ui:Label name="ProgressDash" text="Dash Distance bonus: -" class="ds-info" />
+                    <ui:VisualElement class="ds-spacer" />
+                    <ui:VisualElement name="ProgressBackRow" class="ds-row">
+                        <ui:Label text="Back" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+
+                <ui:VisualElement name="GuidePanel" class="ds-screen">
+                    <ui:Label text="Guide" class="ds-title" />
+                    <ui:VisualElement class="ds-title-rule" />
+                    <ui:ScrollView name="GuideScroll" class="ds-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" mouse-wheel-scroll-size="60">
+                        <ui:Label text="Controls" class="ds-info-heading" />
+                        <ui:Label text="W A S D - Move" class="ds-info" />
+                        <ui:Label text="Mouse - Look" class="ds-info" />
+                        <ui:Label text="Left Mouse - Sword attack" class="ds-info" />
+                        <ui:Label text="Right Mouse - Fire off-hand weapon (spends 1 charge slot)" class="ds-info" />
+                        <ui:Label text="Shift - Dash (grants brief invincibility)" class="ds-info" />
+                        <ui:Label text="Space - Jump" class="ds-info" />
+                        <ui:Label text="G - Open / close the Altar card shop" class="ds-info" />
+                        <ui:Label text="R - In the Altar: reroll the offer (once per offer, free)" class="ds-info" />
+                        <ui:Label text="Esc - Pause" class="ds-info" />
+                        <ui:Label text="The Charge Meter" class="ds-info-heading" />
+                        <ui:Label text="Landing sword hits fills the meter. Each filled slot is one gun shot. There is no reloading and no free ammo - to shoot, you must first fight up close." class="ds-info" />
+                        <ui:Label text="Survival" class="ds-info-heading" />
+                        <ui:Label text="There are no healing pickups. Each cleared wave offers 3 upgrade cards at the Altar - buy one with Essence (double-click or Enter). Offers you don't use are saved: press G any time to come back to them." class="ds-info" />
+                    </ui:ScrollView>
+                    <ui:VisualElement name="GuideBackRow" class="ds-row">
+                        <ui:Label text="Back" class="ds-row-label" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                            <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="PauseArt" class="ds-panel-art ds-art-front" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
