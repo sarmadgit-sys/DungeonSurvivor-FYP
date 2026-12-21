@@ -1,0 +1,121 @@
+
+
+:root {
+    --font-body: url("project://database/Assets/UI/Fonts/Vollkorn%20SDF.asset");
+
+    --menu-background-tint: rgb(180, 180, 180);
+
+    --color-text: rgb(255, 255, 255);
+    --color-text-shadow: rgba(0, 0, 0, 0.55);
+
+    --color-glow: rgba(176, 132, 255, 0.85);
+    --color-glow-pressed: rgba(255, 255, 255, 1);
+    --glow-blur: 8px;
+    --glow-blur-pressed: 8px;
+
+    --menu-item-font-size: 32px;
+    --menu-item-row-height: 64px;
+    --menu-item-width: 420px;
+    --menu-item-letter-spacing: 1.5px;
+
+    --menu-band-image: url("project://database/Assets/UI/Art/UI_GlowBand.png");
+    --menu-band-size: 380px 46px;
+    --color-band-idle: rgba(255, 255, 255, 0);
+    --color-band-pressed: rgba(255, 255, 255, 0.3);
+    --menu-item-hover-scale: 1.25;
+    --menu-item-pressed-scale: 1.1;
+    --menu-item-disabled-opacity: 0.4;
+
+    --font-menu: url("project://database/Assets/UI/Fonts/Lora%20SemiBold%20SDF.asset");
+    --font-title: url("project://database/Assets/UI/Fonts/Cinzel%20Bold%20SDF.asset");
+
+    --overlay-dim: rgba(4, 3, 8, 0.78);
+    --panel-bg: rgba(14, 11, 22, 0.94);
+    --panel-border: rgb(105, 75, 170);
+    --panel-glow: rgba(85, 45, 160, 0.55);
+    --panel-border-danger: rgb(170, 45, 45);
+    --panel-glow-danger: rgba(220, 40, 40, 0.5);
+    --color-glow-danger: rgba(255, 90, 90, 0.85);
+    --panel-border-victory: rgb(60, 165, 85);
+    --panel-glow-victory: rgba(45, 200, 90, 0.5);
+    --color-glow-victory: rgba(110, 255, 140, 0.85);
+
+    --panel-width: 1300px;
+    --panel-height: 760px;
+    --panel-art-width: 494px;
+
+    --menu-pattern: url("project://database/Assets/UI/Art/Menu_Pattern.png");
+
+    --menu-title-size: 60px;
+    --menu-row-size: 32px;
+    --settings-row-size: 24px;
+    --menu-body-size: 19px;
+    --menu-section-color: rgb(170, 150, 230);
+    --menu-body-color: rgb(215, 210, 230);
+
+    --menu-underline: rgba(255, 255, 255, 0.9);
+    --menu-underline-selected: rgb(230, 215, 255);
+    --menu-row-selected-scale: 1.08;
+    --menu-disabled-opacity-overlay: 0.35;
+
+    --slider-track: rgba(255, 255, 255, 0.22);
+    --slider-fill: rgb(255, 255, 255);
+
+    --altar-dim: rgba(4, 3, 8, 0.6);
+    --altar-card-width: 400px;
+    --altar-card-height: 660px;
+    --altar-header-height: 199px;
+    --altar-card-radius: 22px;
+    --altar-card-body: rgba(0, 0, 0, 0.65);
+    --altar-selected-scale: 1.06;
+    --altar-unselected-scale: 0.94;
+    --altar-unselected-drop: 30px;
+    --altar-locked-opacity: 0.45;
+    --glow-common: rgba(255, 255, 255, 0.45);
+    --glow-rare: rgba(70, 140, 255, 0.75);
+    --glow-legendary: rgba(255, 195, 70, 0.8);
+    --altar-owned-color: rgb(225, 205, 150);
+    --altar-cost-locked: rgb(220, 90, 90);
+
+    --rarity-common: rgb(140, 140, 140);
+    --rarity-rare: rgb(70, 140, 255);
+    --rarity-legendary: rgb(235, 185, 60);
+
+    --hud-bar-red: url("project://database/Assets/UI/Art/HUD_Bar_Red.png");
+    --hud-bar-blue: url("project://database/Assets/UI/Art/HUD_Bar_Blue.png");
+    --hud-bar-track: rgba(15, 8, 8, 0.75);
+    --hud-bar-border: rgba(0, 0, 0, 0.8);
+    --hud-pip-empty: rgba(5, 15, 25, 0.7);
+
+    --hud-emblem-backing: rgba(0, 0, 0, 0.7);
+    --hud-emblem-ready-scale: 1.12;
+
+    --hud-crosshair: rgba(235, 235, 235, 0.9);
+    --hud-enemy-bar: rgb(191, 0, 0);
+    --hud-enemy-glow: rgba(220, 0, 0, 0.5);
+
+    --hud-pip-pulse-scale-x: 1.08;
+    --hud-pip-pulse-scale-y: 1.6;
+    --hud-pip-pulse-border: rgba(255, 255, 255, 0.9);
+
+    --hud-text-large: 26px;
+    --hud-text-small: 20px;
+
+    --hud-boss-bar-width: 760px;
+    --hud-boss-bar-height: 18px;
+    --hud-boss-name-size: 30px;
+    --hud-boss-name-color: rgb(235, 220, 200);
+    --hud-boss-lag: rgba(255, 235, 200, 0.85);
+    --hud-boss-title-size: 72px;
+
+    --hud-countdown-size: 64px;
+    --hud-countdown-caption-size: 22px;
+    --hud-countdown-thump-scale: 1.35;
+    --hud-countdown-urgent: rgb(255, 90, 70);
+    --hud-countdown-boss: rgb(255, 150, 120);
+    --hud-countdown-hint: rgb(235, 200, 90);
+    --hud-countdown-hint-size: 18px;
+
+    --menu-item-transition: 0.12s;
+    --menu-item-press-transition: 0.03s;
+}

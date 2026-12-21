@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MainMenuStyles.uss" />
+    <ui:VisualElement name="MainMenuRoot" class="mm-root">
+        <ui:VisualElement name="Logo" class="mm-logo" />
+
+        <ui:VisualElement name="MenuList" class="mm-list">
+            <ui:Button name="ContinueButton" text="Continue" class="mm-item" />
+            <ui:Button name="NewGameButton" text="New Game" class="mm-item" />
+            <ui:Button name="LoadGameButton" text="Load Game" class="mm-item" />
+            <ui:Button name="OptionsButton" text="Options" class="mm-item" />
+            <ui:Button name="QuitButton" text="Quit Game" class="mm-item" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

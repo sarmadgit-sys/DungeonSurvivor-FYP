@@ -1,0 +1,164 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/MenuStyles.uss" />
+    <!-- Shared by the Main Menu (Options) and the Pause menu (Settings).
+         The options scroll between the fixed title and the fixed Back row. -->
+    <ui:VisualElement name="SettingsRoot" class="ds-overlay">
+        <ui:VisualElement class="ds-panel">
+            <ui:VisualElement class="ds-panel-glow" picking-mode="Ignore" />
+            <ui:VisualElement class="ds-panel-content">
+                <ui:Label text="Settings" class="ds-title" />
+                <ui:VisualElement class="ds-title-rule" />
+                <ui:ScrollView name="SettingsScroll" class="ds-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" mouse-wheel-scroll-size="60">
+                    <ui:Label text="DISPLAY" class="ds-section" />
+                    <ui:VisualElement name="FullscreenRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Fullscreen" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-selector">
+                                <ui:Button name="FullscreenPrev" text="&#x2039;" class="ds-arrow" />
+                                <ui:Label name="FullscreenValue" text="-" class="ds-selector-value" />
+                                <ui:Button name="FullscreenNext" text="&#x203A;" class="ds-arrow" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="ResolutionRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Resolution" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-selector">
+                                <ui:Button name="ResolutionPrev" text="&#x2039;" class="ds-arrow" />
+                                <ui:Label name="ResolutionValue" text="-" class="ds-selector-value" />
+                                <ui:Button name="ResolutionNext" text="&#x203A;" class="ds-arrow" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="QualityRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Quality" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-selector">
+                                <ui:Button name="QualityPrev" text="&#x2039;" class="ds-arrow" />
+                                <ui:Label name="QualityValue" text="-" class="ds-selector-value" />
+                                <ui:Button name="QualityNext" text="&#x203A;" class="ds-arrow" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label text="AUDIO" class="ds-section" />
+                    <ui:VisualElement name="MasterVolumeRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Master Volume" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="MasterVolumeSlider" low-value="0" high-value="1" class="ds-slider" />
+                            <ui:Label name="MasterVolumeValue" text="100%" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <!-- Ambient/Voice/Music/Sound FX are switched off in code until the audio mixer exists. -->
+                    <ui:VisualElement name="AmbientVolumeRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Ambient Sounds" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="AmbientVolumeSlider" low-value="0" high-value="1" class="ds-slider" />
+                            <ui:Label name="AmbientVolumeValue" text="100%" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="VoiceVolumeRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Voice Volume" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="VoiceVolumeSlider" low-value="0" high-value="1" class="ds-slider" />
+                            <ui:Label name="VoiceVolumeValue" text="100%" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="MusicVolumeRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Music Volume" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="MusicVolumeSlider" low-value="0" high-value="1" class="ds-slider" />
+                            <ui:Label name="MusicVolumeValue" text="100%" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="SfxVolumeRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Sound FX Volume" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="SfxVolumeSlider" low-value="0" high-value="1" class="ds-slider" />
+                            <ui:Label name="SfxVolumeValue" text="100%" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                    <ui:Label text="CONTROLS" class="ds-section" />
+                    <ui:VisualElement name="MouseSensitivityRow" class="ds-settings-row">
+                        <ui:VisualElement class="ds-row-col" picking-mode="Ignore">
+                            <ui:Label text="Mouse Sensitivity" class="ds-row-label" picking-mode="Ignore" />
+                            <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                                <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                                <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:VisualElement class="ds-control">
+                            <ui:VisualElement class="ds-control-glow" picking-mode="Ignore" />
+                            <ui:Slider name="MouseSensitivitySlider" low-value="0.25" high-value="3" class="ds-slider" />
+                            <ui:Label name="MouseSensitivityValue" text="1.00x" class="ds-value" />
+                        </ui:VisualElement>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+                <ui:VisualElement name="BackRow" class="ds-row">
+                    <ui:Label text="Back" class="ds-row-label" picking-mode="Ignore" />
+                    <ui:VisualElement class="ds-row-rule" picking-mode="Ignore">
+                        <ui:VisualElement class="ds-row-rule-glow" picking-mode="Ignore" />
+                        <ui:VisualElement class="ds-row-rule-line" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="SettingsArt" class="ds-panel-art ds-art-left" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

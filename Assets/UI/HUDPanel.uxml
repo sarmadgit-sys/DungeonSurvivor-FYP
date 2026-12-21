@@ -1,0 +1,71 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Style src="project://database/Assets/UI/Theme.uss" />
+    <ui:Style src="project://database/Assets/UI/HUDStyles.uss" />
+    <!-- picking-mode="Ignore" everywhere: the HUD must never swallow mouse
+         clicks, or LMB/RMB could hit the UI instead of attacking. -->
+    <ui:VisualElement name="HUDRoot" class="hud-root" picking-mode="Ignore">
+
+        <!-- Top-left: dash emblem, health bar, charge pips -->
+        <ui:VisualElement name="Emblem" class="hud-emblem" picking-mode="Ignore">
+            <ui:VisualElement class="hud-emblem-layer hud-emblem-backing" picking-mode="Ignore" />
+            <ui:VisualElement class="hud-emblem-layer hud-emblem-empty" picking-mode="Ignore" />
+            <ui:VisualElement name="EmblemFillClip" class="hud-emblem-fill-clip" picking-mode="Ignore">
+                <ui:VisualElement class="hud-emblem-full" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <ui:VisualElement name="HealthBar" class="hud-bar hud-health-bar" picking-mode="Ignore">
+            <ui:VisualElement name="HealthBarFill" class="hud-bar-fill hud-health-fill" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <ui:VisualElement name="ChargeMeterContainer" class="hud-pips" picking-mode="Ignore" />
+
+        <!-- Top-right: run info -->
+        <ui:VisualElement name="WaveInfoContainer" class="hud-run-info" picking-mode="Ignore">
+            <ui:Label name="WaveLabel" text="Wave 1 / 3" class="hud-text hud-text-large" picking-mode="Ignore" />
+            <ui:Label name="EnemiesLabel" text="Enemies: 0" class="hud-text" picking-mode="Ignore" />
+            <ui:Label name="EssenceLabel" text="Essence: 0" class="hud-text" picking-mode="Ignore" />
+            <ui:Label name="UpgradesLabel" text="1 upgrade waiting [G]" class="hud-text hud-upgrades" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <!-- Top-centre: the between-wave countdown. Hidden during a wave. -->
+        <ui:VisualElement name="Countdown" class="hud-countdown" picking-mode="Ignore">
+            <ui:Label name="CountdownCaption" text="Next wave in" class="hud-countdown-caption" picking-mode="Ignore" />
+            <ui:Label name="CountdownNumber" text="30" class="hud-countdown-number" picking-mode="Ignore" />
+            <ui:Label name="CountdownHint" text="Stand in the rune circle to skip" class="hud-countdown-hint" picking-mode="Ignore" />
+        </ui:VisualElement>
+
+        <!-- Top-centre: the boss's name and health. Hidden unless a boss is alive. -->
+        <ui:VisualElement name="BossBar" class="hud-boss" picking-mode="Ignore">
+            <ui:Label name="BossName" text="Boss" class="hud-boss-name" picking-mode="Ignore" />
+            <ui:VisualElement class="hud-bar hud-boss-bar" picking-mode="Ignore">
+                <ui:VisualElement name="BossBarLag" class="hud-boss-lag" picking-mode="Ignore" />
+                <ui:VisualElement name="BossBarFill" class="hud-bar-fill hud-boss-fill" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+        <!-- Centre: the boss's name, shown big for a few seconds when it appears. -->
+        <ui:Label name="BossTitle" text="Boss" class="hud-boss-title" picking-mode="Ignore" />
+
+        <!-- Centre: a zero-size anchor at the exact screen centre; the crosshair
+             parts and enemy bar are offset from it in px. -->
+        <ui:VisualElement name="CenterAnchor" class="hud-center-anchor" picking-mode="Ignore">
+            <ui:VisualElement class="hud-cross hud-cross-left" picking-mode="Ignore" />
+            <ui:VisualElement class="hud-cross hud-cross-dot" picking-mode="Ignore" />
+            <ui:VisualElement class="hud-cross hud-cross-right" picking-mode="Ignore" />
+            <ui:VisualElement class="hud-cross hud-cross-stem" picking-mode="Ignore" />
+
+            <ui:VisualElement name="EnemyBar" class="hud-enemy-bar" picking-mode="Ignore">
+                <!-- The glow sits in its own track whose width follows the
+                     health, so the haze is always exactly as long as the line. -->
+                <ui:VisualElement name="EnemyGlowTrack" class="hud-enemy-glow-track" picking-mode="Ignore">
+                    <ui:VisualElement class="hud-enemy-glow" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:VisualElement name="EnemyBarFill" class="hud-enemy-fill" picking-mode="Ignore">
+                    <ui:VisualElement class="hud-enemy-dot" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+
+    </ui:VisualElement>
+</ui:UXML>
