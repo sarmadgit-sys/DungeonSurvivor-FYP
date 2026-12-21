@@ -1,0 +1,415 @@
+{
+ "character": "BlindAssassin",
+ "rig": "BlindAssassin_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_Idle",
+   "name": "BlindAssassin_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 73,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_Walk",
+   "name": "BlindAssassin_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 35,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_Run",
+   "name": "BlindAssassin_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 19,
+   "fps": 30,
+   "note": "in-place run cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_Roar",
+   "name": "BlindAssassin_Roar",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 72,
+   "fps": 30,
+   "note": "roar / taunt; events RoarStart, RoarEnd",
+   "events": [
+    {
+     "name": "RoarStart",
+     "frame": 19
+    },
+    {
+     "name": "RoarEnd",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_Death",
+   "name": "BlindAssassin_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 64,
+   "fps": 30,
+   "note": "death (back); event Fall (ground impact); ends lying, hold last frame",
+   "events": [
+    {
+     "name": "Fall",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_DaggerCombo",
+   "name": "BlindAssassin_DaggerCombo",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 62,
+   "fps": 30,
+   "note": "4-hit dagger string: R mid cut, L backhand, R rising cut, double finisher",
+   "events": [
+    {
+     "name": "Hit1",
+     "frame": 8
+    },
+    {
+     "name": "Hit2",
+     "frame": 18
+    },
+    {
+     "name": "Hit3",
+     "frame": 29
+    },
+    {
+     "name": "Hit4",
+     "frame": 43
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_StepSlash",
+   "name": "BlindAssassin_StepSlash",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 48,
+   "fps": 30,
+   "note": "closing step + quick slash; in code move about 0.5 m forward between Step and Hit",
+   "events": [
+    {
+     "name": "Step",
+     "frame": 14
+    },
+    {
+     "name": "Hit",
+     "frame": 18
+    }
+   ],
+   "moveStart": 14,
+   "moveEnd": 18,
+   "moveMetres": 0.5
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_BladeKickCombo",
+   "name": "BlindAssassin_BladeKickCombo",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 86,
+   "fps": 30,
+   "note": "alternating blade and leg strikes: slash, backhand, front kick, slash, side kick",
+   "events": [
+    {
+     "name": "Hit1",
+     "frame": 9
+    },
+    {
+     "name": "Hit2",
+     "frame": 18
+    },
+    {
+     "name": "Hit3",
+     "frame": 28
+    },
+    {
+     "name": "Hit4",
+     "frame": 45
+    },
+    {
+     "name": "Hit5",
+     "frame": 57
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_SpinningKicks",
+   "name": "BlindAssassin_SpinningKicks",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 64,
+   "fps": 30,
+   "note": "2 chambered spin kicks: ground roundhouse then jumping spin kick",
+   "events": [
+    {
+     "name": "Hit1",
+     "frame": 11
+    },
+    {
+     "name": "Hit2",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_PerilousSweep",
+   "name": "BlindAssassin_PerilousSweep",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 68,
+   "fps": 30,
+   "note": "unblockable-style LOW sweep; Telegraph = wind-up starts (show warning)",
+   "events": [
+    {
+     "name": "Telegraph",
+     "frame": 4
+    },
+    {
+     "name": "Hit",
+     "frame": 28
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_PerilousThrust",
+   "name": "BlindAssassin_PerilousThrust",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 60,
+   "fps": 30,
+   "note": "lunging thrust; in code move about 1.2 m forward between Lunge and Hit",
+   "events": [
+    {
+     "name": "Telegraph",
+     "frame": 4
+    },
+    {
+     "name": "Lunge",
+     "frame": 24
+    },
+    {
+     "name": "Hit",
+     "frame": 29
+    }
+   ],
+   "moveStart": 24,
+   "moveEnd": 29,
+   "moveMetres": 1.2
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_ButterflyLeap",
+   "name": "BlindAssassin_ButterflyLeap",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 62,
+   "fps": 30,
+   "note": "in-place butterfly-twist leap + landing stab; move about 1.94 m in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 12
+    },
+    {
+     "name": "Hit",
+     "frame": 32
+    },
+    {
+     "name": "Land",
+     "frame": 32
+    }
+   ],
+   "moveStart": 12,
+   "moveEnd": 32,
+   "moveMetres": 1.94
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_WireLeap",
+   "name": "BlindAssassin_WireLeap",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 36,
+   "fps": 30,
+   "note": "coil and launch up to the wire (1.49 m); ends in the WirePerch pose",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 11
+    },
+    {
+     "name": "Perch",
+     "frame": 31
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_WirePerch",
+   "name": "BlindAssassin_WirePerch",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 60,
+   "fps": 30,
+   "note": "balancing crouch on the wire, arms out; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_WireDiveStrike",
+   "name": "BlindAssassin_WireDiveStrike",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 46,
+   "fps": 30,
+   "note": "dive slash starting from WirePerch (1.49 m up); move toward the target in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 9
+    },
+    {
+     "name": "Hit",
+     "frame": 19
+    },
+    {
+     "name": "Land",
+     "frame": 20
+    }
+   ],
+   "moveStart": 9,
+   "moveEnd": 20,
+   "moveMetres": 2.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_WireDiveKick",
+   "name": "BlindAssassin_WireDiveKick",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 46,
+   "fps": 30,
+   "note": "dive kick starting from WirePerch (1.49 m up); move toward the target in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 9
+    },
+    {
+     "name": "Hit",
+     "frame": 19
+    },
+    {
+     "name": "Land",
+     "frame": 21
+    }
+   ],
+   "moveStart": 9,
+   "moveEnd": 21,
+   "moveMetres": 2.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_DiveStrike",
+   "name": "BlindAssassin_DiveStrike",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 64,
+   "fps": 30,
+   "note": "jump (1.49 m) into a dive slash, starts and ends on the ground; move toward the target in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 12
+    },
+    {
+     "name": "Apex",
+     "frame": 24
+    },
+    {
+     "name": "Hit",
+     "frame": 34
+    },
+    {
+     "name": "Land",
+     "frame": 35
+    }
+   ],
+   "moveStart": 12,
+   "moveEnd": 35,
+   "moveMetres": 2.0
+  },
+  {
+   "take": "BlindAssassin_Rig|BlindAssassin_DiveKick",
+   "name": "BlindAssassin_DiveKick",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 64,
+   "fps": 30,
+   "note": "jump (1.49 m) into a dive kick, starts and ends on the ground; move toward the target in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 12
+    },
+    {
+     "name": "Apex",
+     "frame": 24
+    },
+    {
+     "name": "Hit",
+     "frame": 35
+    },
+    {
+     "name": "Land",
+     "frame": 36
+    }
+   ],
+   "moveStart": 12,
+   "moveEnd": 36,
+   "moveMetres": 2.0
+  }
+ ]
+}

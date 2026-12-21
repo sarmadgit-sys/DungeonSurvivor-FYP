@@ -1,0 +1,190 @@
+{
+ "character": "FungalOgre",
+ "rig": "FungalOgre_Rig",
+ "fps": 30,
+ "clips": [
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Idle",
+   "name": "FungalOgre_Idle",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 97,
+   "fps": 30,
+   "note": "breathing idle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Walk",
+   "name": "FungalOgre_Walk",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 41,
+   "fps": 30,
+   "note": "in-place walk cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Run",
+   "name": "FungalOgre_Run",
+   "loop": true,
+   "rootMotion": false,
+   "frames": 25,
+   "fps": 30,
+   "note": "in-place run cycle; loop",
+   "events": [],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Roar",
+   "name": "FungalOgre_Roar",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 80,
+   "fps": 30,
+   "note": "roar / taunt; events RoarStart, RoarEnd",
+   "events": [
+    {
+     "name": "RoarStart",
+     "frame": 19
+    },
+    {
+     "name": "RoarEnd",
+     "frame": 56
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_ClubSmashCombo",
+   "name": "FungalOgre_ClubSmashCombo",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 95,
+   "fps": 30,
+   "note": "3-hit club string: diagonal smash, horizontal sweep, overhead slam; free arm counterbalances",
+   "events": [
+    {
+     "name": "Hit1",
+     "frame": 18
+    },
+    {
+     "name": "Hit2",
+     "frame": 41
+    },
+    {
+     "name": "GroundImpact",
+     "frame": 67
+    },
+    {
+     "name": "Hit3",
+     "frame": 67
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_LeapSlam",
+   "name": "FungalOgre_LeapSlam",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 80,
+   "fps": 30,
+   "note": "in-place leap + one-handed ground slam; move about 2.48 m in code between TakeOff and Land",
+   "events": [
+    {
+     "name": "TakeOff",
+     "frame": 17
+    },
+    {
+     "name": "Land",
+     "frame": 36
+    },
+    {
+     "name": "SlamImpact",
+     "frame": 36
+    }
+   ],
+   "moveStart": 17,
+   "moveEnd": 36,
+   "moveMetres": 2.48
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Tackle",
+   "name": "FungalOgre_Tackle",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 65,
+   "fps": 30,
+   "note": "in-place shoulder charge; move about 3.10 m in code between ChargeStart and Hit",
+   "events": [
+    {
+     "name": "ChargeStart",
+     "frame": 12
+    },
+    {
+     "name": "Hit",
+     "frame": 24
+    }
+   ],
+   "moveStart": 12,
+   "moveEnd": 24,
+   "moveMetres": 3.1
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_GasAOE",
+   "name": "FungalOgre_GasAOE",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 84,
+   "fps": 30,
+   "note": "spore gas burst around the body (VFX_Chest / VFX_Root); events GasStart, GasEnd",
+   "events": [
+    {
+     "name": "GasStart",
+     "frame": 22
+    },
+    {
+     "name": "GasEnd",
+     "frame": 58
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  },
+  {
+   "take": "FungalOgre_Rig|FungalOgre_Death",
+   "name": "FungalOgre_Death",
+   "loop": false,
+   "rootMotion": false,
+   "frames": 70,
+   "fps": 30,
+   "note": "death (forward): drops to the knees and falls face down; event Fall; hold last frame",
+   "events": [
+    {
+     "name": "Kneel",
+     "frame": 20
+    },
+    {
+     "name": "Fall",
+     "frame": 32
+    }
+   ],
+   "moveStart": 0,
+   "moveEnd": 0,
+   "moveMetres": 0.0
+  }
+ ]
+}
